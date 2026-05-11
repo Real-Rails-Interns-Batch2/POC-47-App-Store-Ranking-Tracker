@@ -1,0 +1,13 @@
+{
+  "name": "app-store-ranking-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"cd POC-47-App-Store-Ranking-Tracker && .\\venv\\Scripts\\python.exe main.py\" \"cd POC-47-App-Store-Ranking-Tracker/frontend && npm run dev\"",
+    "start-backend": "cd POC-47-App-Store-Ranking-Tracker && .\\venv\\Scripts\\python.exe main.py",
+    "start-frontend": "cd POC-47-App-Store-Ranking-Tracker/frontend && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
